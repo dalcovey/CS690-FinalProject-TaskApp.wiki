@@ -25,4 +25,8 @@ As Maya reflects on the day, she feels excited about the festival but overwhelme
 Create a software to record vendors, volunteers, and schedule all in one place to allow more management time to be focused on event organizing.
 
 ## Use Cases
+- UC1: 
 
+## Constraints
+- Must use dotnet 8.0.
+- Application must be a console project.
