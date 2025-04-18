@@ -24,7 +24,7 @@ As Maya reflects on the day, she feels excited about the festival but overwhelme
 ## Business Requirements
 Create a software to record vendors, volunteers, and schedule all in one place to allow more management time to be focused on event organizing.
 
-## Use Cases
+## Use Cases and Functional Requirements
 - UC1: Track vendors
   - [FR1.1](https://github.com/dalcovey/CS690-FinalProject-TaskApp/issues/1): Users may add new vendors.
   - [FR1.2](https://github.com/dalcovey/CS690-FinalProject-TaskApp/issues/2): Users may list all vendors.
