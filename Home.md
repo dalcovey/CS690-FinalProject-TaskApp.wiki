@@ -26,9 +26,9 @@ Create a software to record vendors, volunteers, and schedule all in one place t
 
 ## Use Cases
 - UC1: Track vendors
-  - FR1.1: Users may add new vendors.
-  - FR1.2: Users may list all vendors.
-  - FR1.3: Users may remove vendors.
+  - [FR1.1](https://github.com/dalcovey/CS690-FinalProject-TaskApp/issues/1): Users may add new vendors.
+  - [FR1.2](https://github.com/dalcovey/CS690-FinalProject-TaskApp/issues/2): Users may list all vendors.
+  - [FR1.3](https://github.com/dalcovey/CS690-FinalProject-TaskApp/issues/3): Users may remove vendors.
 - UC2: Track volunteers
   - FR2.1: Users may add new volunteers.
   - FR2.2: Users may list all volunteers.
