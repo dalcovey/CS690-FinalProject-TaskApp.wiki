@@ -26,17 +26,17 @@ Create a software to record vendors, volunteers, and schedule all in one place t
 
 ## Use Cases
 - UC1: Track vendors
-  - FR1.1: The system shall allow users to add new vendors.
-  - FR1.2: The system shall allow users to list all vendors.
-  - FR1.3: The system shall allow users to remove vendors.
+  - FR1.1: Users may add new vendors.
+  - FR1.2: Users may list all vendors.
+  - FR1.3: Users may remove vendors.
 - UC2: Track volunteers
-  - FR2.1: The system shall allow users to add new volunteers.
-  - FR2.2: The system shall allow users to list all volunteers.
-  - FR2.3: The system shall allow users to remove volunteers.
+  - FR2.1: Users may add new volunteers.
+  - FR2.2: Users may list all volunteers.
+  - FR2.3: Users may remove volunteers.
 - UC3: Track schedule
-  - FR3.1: The system shall allow users to add events with associated date and time.
-  - FR3.2: The system shall allow users to list all events with their dates and times.
-  - FR3.3: The system shall allow users to remove events.
+  - FR3.1: Users may add events with associated date and time.
+  - FR3.2: Users may list all events with their dates and times.
+  - FR3.3: Users may remove events.
 ### Non-Functional Requirements
 - NFR1 (Usability): The CLI should provide clear prompts, help commands, and user-friendly messages.
 - NFR2 (Performance): All CRUD operations (create/read/update/delete) should respond within 1 second.
