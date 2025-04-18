@@ -1,4 +1,4 @@
-## Scenario:
+## Scenario
  _**Scenario: A Day in the Life of Maya**_
 
 **Morning**
