@@ -25,7 +25,18 @@ As Maya reflects on the day, she feels excited about the festival but overwhelme
 Create a software to record vendors, volunteers, and schedule all in one place to allow more management time to be focused on event organizing.
 
 ## Use Cases
-- UC1: 
+- UC1: Track vendors
+  - FR1.1: The system shall allow users to add new vendors.
+  - FR1.2: The system shall allow users to list all vendors.
+  - FR1.3: The system shall allow users to remove vendors.
+- UC2: Track volunteers
+  - FR2.1: The system shall allow users to add new volunteers.
+  - FR2.2: The system shall allow users to list all volunteers.
+  - FR2.3: The system shall allow users to remove volunteers.
+- UC3: Track schedule
+  - FR3.1: The system shall allow users to add events with associated date and time.
+  - FR3.2: The system shall allow users to list all events with their dates and times.
+  - FR3.3: The system shall allow users to remove events.
 
 ## Constraints
 - Must use dotnet 8.0.
