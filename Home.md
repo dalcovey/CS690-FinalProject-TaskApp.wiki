@@ -30,17 +30,17 @@ Create a software to record vendors, volunteers, and schedule all in one place t
   - [FR1.2](https://github.com/dalcovey/CS690-FinalProject-TaskApp/issues/2): Users may list all vendors.
   - [FR1.3](https://github.com/dalcovey/CS690-FinalProject-TaskApp/issues/3): Users may remove vendors.
 - UC2: Track volunteers
-  - FR2.1: Users may add new volunteers.
-  - FR2.2: Users may list all volunteers.
-  - FR2.3: Users may remove volunteers.
+  - [FR2.1](https://github.com/dalcovey/CS690-FinalProject-TaskApp/issues/4): Users may add new volunteers.
+  - [FR2.2](https://github.com/dalcovey/CS690-FinalProject-TaskApp/issues/5): Users may list all volunteers.
+  - [FR2.3](https://github.com/dalcovey/CS690-FinalProject-TaskApp/issues/6): Users may remove volunteers.
 - UC3: Track schedule
-  - FR3.1: Users may add events with associated date and time.
-  - FR3.2: Users may list all events with their dates and times.
-  - FR3.3: Users may remove events.
+  - [FR3.1](https://github.com/dalcovey/CS690-FinalProject-TaskApp/issues/7): Users may add events with associated date and time.
+  - [FR3.2](https://github.com/dalcovey/CS690-FinalProject-TaskApp/issues/8): Users may list all events with their dates and times.
+  - [FR3.3](https://github.com/dalcovey/CS690-FinalProject-TaskApp/issues/9): Users may remove events.
 ### Non-Functional Requirements
-- NFR1 (Usability): The CLI should provide clear prompts, help commands, and user-friendly messages.
-- NFR2 (Performance): All CRUD operations (create/read/update/delete) should respond within 1 second.
-- NFR3 (Reliability): The application should not crash on invalid input; all errors should be handled gracefully.
+- [NFR1 (Usability)](https://github.com/dalcovey/CS690-FinalProject-TaskApp/issues/10): The CLI should provide clear prompts, help commands, and user-friendly messages.
+- [NFR2 (Performance)](https://github.com/dalcovey/CS690-FinalProject-TaskApp/issues/11): All CRUD operations (create/read/update/delete) should respond within 1 second.
+- [NFR3 (Reliability)](https://github.com/dalcovey/CS690-FinalProject-TaskApp/issues/12): The application should not crash on invalid input; all errors should be handled gracefully.
 ## Constraints
 - Must use dotnet 8.0.
 - Application must be a console project.
