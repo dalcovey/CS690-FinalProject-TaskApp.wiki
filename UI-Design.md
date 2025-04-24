@@ -6,7 +6,7 @@ Welcome to the Event Tracker App!
 4. Exit
 Select an option:
 
-### Vendor Management Menu
+### Vendor Management Menu:
 --- Vendor Menu ---
 1. Add Vendor
 2. List Vendors
