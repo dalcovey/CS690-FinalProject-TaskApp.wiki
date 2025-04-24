@@ -1,3 +1,5 @@
+![UI Design](https://github.com/user-attachments/assets/d637937b-83e6-4dc1-8a4c-d26478bfd1f1)
+
 - Main Menu > Vendor OR Volunteer OR Event OR End
   - Vendors
     - Add Vendor > [Enter name] > Return to Main Menu
