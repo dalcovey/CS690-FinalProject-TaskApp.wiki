@@ -5,4 +5,4 @@
 ![UC2_ActivityDiagram](https://github.com/user-attachments/assets/e18df92f-95f6-4fec-9b26-ef5b96eef555)
 
 ## UC3: Track Schedule
-[placeholder]
+![UC3_ActivityDiagram](https://github.com/user-attachments/assets/ccd07bc0-97aa-4e5b-b334-12a645aef612)
