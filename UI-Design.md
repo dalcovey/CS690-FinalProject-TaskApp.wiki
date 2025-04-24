@@ -3,7 +3,7 @@ Welcome to the Event Tracker App!
 1. Manage Vendors
 2. Manage Volunteers
 3. Manage Schedule
-4. Exit
+4. Exit \n
 Select an option:
 
 ### Vendor Management Menu:
@@ -11,9 +11,9 @@ Select an option:
 1. Add Vendor
 2. List Vendors
 3. Remove Vendor
-4. Back to Main Menu
+4. Back to Main Menu \n
 Select an option:
 
 ### Add Vendor Flow:
-Enter Vendor Name:
+Enter Vendor Name: \n
 Vendor added successfully!
