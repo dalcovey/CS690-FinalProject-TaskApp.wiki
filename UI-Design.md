@@ -1,26 +1,15 @@
-### Main Menu:
-Welcome to the Event Tracker App!
-1. Manage Vendors
-2. Manage Volunteers
-3. Manage Schedule
-4. Exit 
-
-Select an option:
-
----
-
-### Vendor Management Menu:
---- Vendor Menu ---
-1. Add Vendor
-2. List Vendors
-3. Remove Vendor
-4. Back to Main Menu 
-
-Select an option:
-
----
-
-### Add Vendor Flow:
-Enter Vendor Name: 
-
-Vendor added successfully!
+- Main Menu > Vendor OR Volunteer OR Event OR End
+  - Vendors
+    - Add Vendor > [Enter name] > Return to Main Menu
+    - List Vendor > [Vendors displayed] > Return to Main Menu
+    - Remove Vendor > [Choose vendor] > Return to Main Menu
+  - Volunteers
+    - Add Volunteer > [Enter name] > Return to Main Menu
+    - List Volunteer > [Volunteers displayed] > Return to Main Menu
+    - Remove Volunteer > [Choose volunteer] > Return to Main Menu
+  - Events
+    - Add Event > [Enter name, date/time] > Return to Main Menu
+    - List Events > [Events displayed w/assigned vendors & volunteers] > Return to Main Menu
+    - Remove Event > [Choose event] > Return to Main Menu
+    - Assign Vendor to Event > [Choose Event] > [Choose Vendor] > Return to Main Menu
+    - Assign Volunteer to Event > [Choose Event] > [Choose Volunteer] > Return to Main Menu
