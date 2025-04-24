@@ -7,6 +7,8 @@ Welcome to the Event Tracker App!
 
 Select an option:
 
+---
+
 ### Vendor Management Menu:
 --- Vendor Menu ---
 1. Add Vendor
@@ -15,6 +17,8 @@ Select an option:
 4. Back to Main Menu 
 
 Select an option:
+
+---
 
 ### Add Vendor Flow:
 Enter Vendor Name: 
