@@ -31,3 +31,8 @@ The repository is protected so that the main branch cannot be committed to direc
 1. Create a branch with your changes
 2. Test locally
 3. Commit your branch and create a pull request
+
+## Make a Release
+- Run `dotnet publish` in the solution directory
+- CD to the `Release/net8.0` directory then run `zip -r TaskApp.zip *` to create a zip with the .dll's
+- Create a new release in GitHub with new versioning and release notes.
