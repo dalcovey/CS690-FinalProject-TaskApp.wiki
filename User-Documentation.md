@@ -28,13 +28,13 @@ This document instructs how to use the application once running.
 
 ![image](https://github.com/user-attachments/assets/c217b501-2645-456f-9866-2120e6de1abd)
 
-- Assigning a volunteer to an event will first ask users to input an event ID, then a Volunteer ID. These IDs can be viewed beforehand by selecting to List Events or List Volunteers. If the IDs entered are valid, a confirmation message will display.
+- Assigning a volunteer to an event will first ask users select an event, then select a volunteer to assign. These IDs can also be viewed beforehand by selecting to List Events or List Volunteers. After successful assignment a confirmation message will display.
 
-![image](https://github.com/user-attachments/assets/2673b1c1-1d60-4b3f-86ea-41ccfdd06972)
+![image](https://github.com/user-attachments/assets/f6488f05-9b7f-42db-9e49-4fab8bcfe891)
 
 - Assigning a vendor to an event takes similar ID input. Multiple Volunteers and Vendors may be assigned to each Event. 
 
-![image](https://github.com/user-attachments/assets/7ad0c635-3b1b-4ab4-b4f6-28add3f36d52)
+![image](https://github.com/user-attachments/assets/d28ed680-2c5b-4d35-8ff3-547bf35fe628)
 
 - While listing Volunteers only lists Volunteers and Vendors only lists Vendors, listing Events will display each event along with all associated Volunteers and Vendors.
 
