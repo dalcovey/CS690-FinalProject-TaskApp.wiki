@@ -5,39 +5,37 @@ This document instructs how to use the application once running.
 
 ## Use the Application
 ### Main Menu
-- Here, you can select between the Vendors, Volunteers, or Events menus. Access the menus by typing a number 1-4 and press <kbd>Enter</kbd>. Alternatively, spelling out "vendors", "volunteers", or "events" and pressing <kbd>Enter</kbd> will also navigate to the same menus.
+- Here, you can select between the Vendors, Volunteers, or Events menus. Access the menus using the arrow keys and press <kbd>Enter</kbd>.
 
-![image](https://github.com/user-attachments/assets/d96d2159-30af-4fc2-a675-e9f982de8e8e)
+![image](https://github.com/user-attachments/assets/8ac066d5-b868-4929-8733-4d61c665a88b)
 
 ### Vendor Menu
-- Add a vendor, remove a vendor, list all vendors, or return to the Main Menu. Options are navigated the same way as the Main Menu, typing and pressing enter.
+- Add a vendor, remove a vendor, list all vendors, or return to the Main Menu. Options are navigated the same way as the Main Menu, using the arrow keys.
 
-![image](https://github.com/user-attachments/assets/6f4654b1-d31b-4295-b51f-2754f789dbfa)
+![image](https://github.com/user-attachments/assets/6faa6bb7-afa8-4710-b4d5-433d45787008)
 
 ### Volunteer Menu
 - Add a volunteer, remove a volunteer, list all volunteers, or return to the Main Menu. Same method of selecting an option as the Vendor Menu.
 
-![image](https://github.com/user-attachments/assets/922809a0-e245-4336-b1a4-00dae0e525d2)
+![image](https://github.com/user-attachments/assets/0e67675c-f914-43f0-b2b7-fb723a35b64e)
 
 ### Event Menu
 - The Event Menu has the same first three options as the other two menus. On top of those options, you may also select to assign a volunteer and/or a vendor to an event. 
 
-![image](https://github.com/user-attachments/assets/8767fae5-6725-4215-9513-d4954e82b10e)
+![image](https://github.com/user-attachments/assets/0595991a-abae-4de9-9a14-98521c86b46b)
 
 - Adding an Event will ask for both an Event name as well as a date. The date must be in the format of `yyyy-mm-dd`
 
-![image](https://github.com/user-attachments/assets/44f6f2e5-e1e3-4856-b2c0-03c53b3bef91)
+![image](https://github.com/user-attachments/assets/c217b501-2645-456f-9866-2120e6de1abd)
 
 - Assigning a volunteer to an event will first ask users to input an event ID, then a Volunteer ID. These IDs can be viewed beforehand by selecting to List Events or List Volunteers. If the IDs entered are valid, a confirmation message will display.
 
-![image](https://github.com/user-attachments/assets/c483c824-8f72-4ed5-9e44-e07556e2c095)
+![image](https://github.com/user-attachments/assets/2673b1c1-1d60-4b3f-86ea-41ccfdd06972)
 
 - Assigning a vendor to an event takes similar ID input. Multiple Volunteers and Vendors may be assigned to each Event. 
 
-![image](https://github.com/user-attachments/assets/344b98a0-c751-49d4-b629-3215b765bce5)
+![image](https://github.com/user-attachments/assets/7ad0c635-3b1b-4ab4-b4f6-28add3f36d52)
 
-- While listing Volunteers only lists Volunteers and Vendors only lists Vendors, listing Events will display each event along with all associated Volunteers and Vendors:
-
-![image](https://github.com/user-attachments/assets/d1030332-789c-46b6-8417-9150ef3e922e)
+- While listing Volunteers only lists Volunteers and Vendors only lists Vendors, listing Events will display each event along with all associated Volunteers and Vendors.
 
 _Note: All Volunteer, Vendor, and Event information is stored locally in separate .json files kept in the same directory as the application._
