@@ -8,7 +8,7 @@ This document provides instruction on how to download and use the application.
 - Run this command to clone the repo locally:
   - `git clone https://github.com/dalcovey/CS690-FinalProject-TaskApp`
 
-## Testing (will be implemented in v2)
+## Testing
 - CD into the solution directory
   - `cd TaskAppSolution`
 - Run the test command
