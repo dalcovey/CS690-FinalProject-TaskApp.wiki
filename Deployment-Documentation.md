@@ -7,5 +7,5 @@ _Documentation for a semi-technical user to run/maintain the app._
 
 ## Run the Application
 - Install [dotnet 8.0 runtime](https://dotnet.microsoft.com/en-us/download/dotnet/8.0).
-- CD inside the previously unzipped directory.
+- `cd` inside the previously unzipped directory.
 - Run `dotnet TaskApp.dll` in terminal.
