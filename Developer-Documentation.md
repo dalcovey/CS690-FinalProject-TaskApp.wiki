@@ -22,10 +22,6 @@ Passing tests will indicate that the environment has been setup correctly!
   - `cd TaskApp` change directory to project 
   - `dotnet run`
 
-## Exit the Application
-- Enter `exit` at any point in the application to return to the previous menu.
-- Entering `exit` at the main menu will exit the application completely.
-
 ## Development
 The repository is protected so that the main branch cannot be committed to directly. Follow these steps to contribute:
 1. Create a branch with your changes
